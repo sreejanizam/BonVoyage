@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="navbar.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card Transactions</title>
+    <style>
+        body {
+            font-family: 'Poppins', serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            font-size: 1.5rem;
+        }
+
+        nav {
+            text-align: left; /* Align the navigation links to the left */
+            margin-bottom: 20px; /* Add some space below the nav */
+        }
+
+        nav a {
+            color: black; /* Set hyperlink color to black */
+            text-decoration: none; /* Remove underline */
+            margin: 0 15px; /* Add some space between links */
+        }
+
+        .container {
+            max-width: 550px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: white;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            position: relative;
+            z-index: 1;
+        }
+ h1 {
+            text-align: center; /* Center the heading */
+            margin-bottom: 20px;
+            font-size: 45px;
+            display: flex; /* Use flexbox to align icon and text */
+            justify-content: center; /* Center the content */
+            align-items: center; /* Center the icon vertically with the text */
+        }
+
+        .icon {
+            width: 50px; /* Set the width of the icon */
+            height: 50px; /* Set the height of the icon */
+            margin-right: 10px; /* Space between icon and text */
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .form-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .form-column {
+            flex: 1;
+        }
+
+        .form-column-small {
+            flex: 0 0 120px;
+        }
+
+        label {
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        select,
+        input {
+            width: 100%;
+            padding: 1rem; /* Increased padding for larger inputs */
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 1rem;
+            box-sizing: border-box;
+        }
+
+        /* Increase the width of the name and card number fields */
+        .form-column:nth-child(1) input,
+        .form-column:nth-child(2) input {
+            width: calc(100% - 1rem); /* Make the input fields bigger by 1rem */
+        }
+
+        /* Set fixed width for CVV and Expiry Date inputs */
+        input[type="month"],
+        input[type="text"] {
+            width: 120px; /* Set fixed width for both CVV and Expiry Date */
+        }
+
+        input[type="month"] {
+            appearance: none;
+            -webkit-appearance: none;
+            background-color: white;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            padding: 0.8rem;
+            font-size: 1rem;
+            text-decoration: none;
+        }
+
+        .submit-btn {
+            margin-top: 10px;
+            padding: 14px;
+            width: 100%;
+            font-size: 18px;
+            font-weight: bold;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .submit-btn:hover {
+            background-color: #007bff;
+        }
+
+        .file-upload {
+            display: none;
+        }
+
+        label {
+            background-color: #28a745;
+            color: white;
+            padding: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+            display: inline-block;
+        }
+
+        .confirm-btn {
+            background-color: #28a745; /* Green background */
+            color: white; /* White text */
+            padding: 12px 20px;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .confirm-btn:hover {
+            background-color: #38c1f7f9; /* Darker green on hover */
+        }
+
+        /* Upload Section Styling */
+        .upload-section {
+            display: none; /* Hidden initially */
+            background-color: #f8f9fa; /* Light gray background */
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .upload-section input {
+            width: 80%;
+            padding: 10px;
+            margin-top: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        .upload-section label {
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+        }
+		.icon {
+    width: 100px; /* Set the desired width */
+    height: auto; /* Maintain aspect ratio */
+}
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#" class="logo">BON VOYAGE</a>
+        <ul>
+            <li><a href="homemain.php" class="active">Home</a></li>
+            <li><a href="Loginmain.php">Login</a></li>
+        </ul>
+    </nav>
+
+    <h1>
+        <img src="card.png" class="icon" alt="Icon"> <!-- Replace with your icon path -->
+        Card Details
+    </h1>
+    
+    <div class="container">
+        <form action="card.php" method="POST">
+            <div class="form-row">
+                <div class="form-column">
+                    <label for="name">Enter Name: </label>
+                    <input type="text" id="name" name="name" pattern="[A-Za-z\s]+" required placeholder="Enter your name">
+                </div>
+                <div class="form-column-small">
+                    <label for="cvv">CVV:</label>
+                    <input type="text" id="cvv" name="cvv" maxlength="3" pattern="\d{3}" required placeholder="xxx">
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-column">
+                    <label for="cardNumber">Enter 16 digit card number:</label>
+                    <input type="text" id="cardNumber" name="cardNumber" maxlength="16" pattern="\d{16}" required placeholder="xxxx xxxx xxxx xxxx">
+                </div>
+                <div class="form-column-small">
+                    <label for="expiryDate">Expiry Date:</label>
+                    <input type="month" id="expiryDate" name="expiryDate" required>
+                </div>
+            </div>
+            <!-- Confirm Button -->
+            <button type="submit" class="confirm-btn">CONFIRM</button>
+        </form>
+    </div>
+
+    <script>
+        const today = new Date();
+        const dd = String(today.getDate()).padStart(2, '0');
+        const mm = String(today.getMonth() + 1).padStart(2, '0');
+        const yyyy = today.getFullYear();
+        const minExpiryDate = yyyy + '-' + mm; // format as yyyy-mm
+        document.getElementById('expiryDate').setAttribute('min', minExpiryDate);
+
+        function showAlert() {
+            alert("Thank you for your payment, the confirmation details will be sent to your mail directly.");
+            document.getElementById("uploadSection").style.display = "block";
+        } 
+    </script>
+</body>
+</html>

@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bon Voyage - Gamified Travel Planner</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=Quicksand:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        /* Global Styles */
+        body {
+            font-family: 'Roboto', sans-serif;
+             background: linear-gradient(135deg, #D3A6FF, #F9A8D4, #A2C2F4);
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        h1 {
+            font-family: 'Quicksand', sans-serif;
+            text-align: center;
+            margin-bottom: 20px;
+            color: #ECF0F1;
+        }
+        h1 {
+            font-size: 28px;
+        }
+        h2 {
+		text-align: center;
+            font-size: 24px;
+        }
+
+        header {
+            background-color: #2C3E50;
+            color: #ECF0F1;
+            padding: 25px;
+            text-align: center;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Mission Category Links */
+        #mission-categories {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        #mission-categories a {
+            background-color: #3498DB;
+            color: #FFF;
+            padding: 12px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            margin: 10px;
+            font-size: 16px;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        #mission-categories a:hover {
+            background-color: #2980B9;
+            transform: translateY(-2px);
+        }
+
+        /* Table Styles */
+        table {
+            width: 100%;
+            margin: 30px 0;
+            border-collapse: separate;
+            border-spacing: 0;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+            background-color: #fff;
+            border-radius: 10px;
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #34495E;
+            color: #FFF;
+            font-size: 16px;
+        }
+
+        td {
+            background-color: #ECF0F1;
+            font-size: 14px;
+            border-top: 1px solid #BDC3C7;
+        }
+
+        tr:nth-child(even) td {
+            background-color: #F5F5F5;
+        }
+
+        tr:hover td {
+            background-color: #DCDCDC;
+        }
+
+        /* Submit Form Styles */
+        form {
+            background-color: #fff;
+            padding: 35px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        form label {
+            font-size: 16px;
+            margin-bottom: 8px;
+            display: block;
+            color: #34495E;
+        }
+
+        form select, form input[type="file"], form button {
+            width: 100%;
+            padding: 14px;
+            margin-bottom: 18px;
+            border-radius: 8px;
+            font-size: 16px;
+            border: 1px solid #BDC3C7;
+            background-color: #ECF0F1;
+        }
+
+        form button {
+            background-color: #27AE60;
+            color: #FFF;
+            border: none;
+            cursor: pointer;
+            font-size: 18px;
+            transition: background-color 0.3s;
+        }
+
+        form button:hover {
+            background-color: #2ECC71;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 color="white">Bon Voyage - Gamified Travel Planner</h1>
+    </header>
+
+    <section id="mission-categories">
+        <h2>Choose a Trip Category</h2>
+        <div>
+            <a href="#family-trip">Family Trip</a>
+            <a href="#bachelor-party">Bachelor Party</a>
+            <a href="#adventure-trip">Adventure Trip</a>
+            <a href="#pilgrimage">Pilgrimage</a>
+            <a href="#school-trip">School Trip</a>
+            <a href="#romantic-getaway">Romantic Getaway</a>
+        </div>
+    </section>
+
+    <section id="family-trip">
+        <h2>Family Trip Missions</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Mission</th>
+                    <th>Brownie Points</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Take a family picture at a local landmark</td>
+                    <td>20</td>
+                </tr>
+                <tr>
+                    <td>Try a traditional meal and share a picture</td>
+                    <td>30</td>
+                </tr>
+                <tr>
+                    <td>Attend a cultural event and record a short video</td>
+                    <td>40</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="bachelor-party">
+        <h2>Bachelor Party Missions</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Mission</th>
+                    <th>Brownie Points</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Explore a nightlife spot and post a group photo</td>
+                    <td>50</td>
+                </tr>
+                <tr>
+                    <td>Try a local street food challenge</td>
+                    <td>25</td>
+                </tr>
+                <tr>
+                    <td>Host a themed dress-up night and share a picture</td>
+                    <td>35</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="adventure-trip">
+        <h2>Adventure Trip Missions</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Mission</th>
+                    <th>Brownie Points</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Go trekking and share a view from the top</td>
+                    <td>40</td>
+                </tr>
+                <tr>
+                    <td>Capture a wildlife picture</td>
+                    <td>35</td>
+                </tr>
+                <tr>
+                    <td>Try river rafting and upload a short clip</td>
+                    <td>50</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="school-trip">
+        <h2>School Trip Missions</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Mission</th>
+                    <th>Brownie Points</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Take a group picture with your classmates</td>
+                    <td>20</td>
+                </tr>
+                <tr>
+                    <td>Visit a historical monument and share its story</td>
+                    <td>30</td>
+                </tr>
+                <tr>
+                    <td>Participate in a local workshop and share your creation</td>
+                    <td>40</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="romantic-getaway">
+        <h2>Romantic Getaway Missions</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Mission</th>
+                    <th>Brownie Points</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Capture a sunset or sunrise together</td>
+                    <td>40</td>
+                </tr>
+                <tr>
+                    <td>Write a short romantic note and share</td>
+                    <td>20</td>
+                </tr>
+                <tr>
+                    <td>Give local flowers to your partner and capture a picture</td>
+                    <td>30</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="submit-mission">
+        <h2>Submit Your Completed Mission</h2>
+        <form action="submit_mission.php" method="POST" enctype="multipart/form-data">
+            <label for="category">Select Category:</label>
+            <select name="category" id="category" required>
+                <option value="Family Trip">Family Trip</option>
+                <option value="Bachelor Party">Bachelor Party</option>
+                <option value="Adventure Trip">Adventure Trip</option>
+                <option value="School Trip">School Trip</option>
+                <option value="Romantic Getaway">Romantic Getaway</option>
+            </select>
+
+            <label for="mission">Select Mission:</label>
+            <select name="mission" id="mission" required>
+                <option value="Take a family picture at a local landmark">Take a family picture at a local landmark</option>
+                <option value="Try a traditional meal and share a picture">Try a traditional meal and share a picture</option>
+                <option value="Attend a cultural event and record a short video">Attend a cultural event and record a short video</option>
+                <option value="Explore a nightlife spot and post a group photo">Explore a nightlife spot and post a group photo</option>
+                <option value="Participate in a local workshop and share your creation">Participate in a local workshop and share</option>
+            </select>
+
+            <label for="proof">Upload Proof (Image or Video):</label>
+            <input type="file" name="proof" id="proof" required accept="image/*,video/*">
+
+            <button type="submit">Submit Mission</button>
+        </form>
+    </section>
+</body>
+</html>
+
+
+

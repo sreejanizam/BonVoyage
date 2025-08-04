@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Trip</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        .booking .book-form{
+            padding:2rem;
+            background: #f4f4f4;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease-in-out;
+        }
+        
+        .booking .book-form:hover {
+            transform: scale(1.02);
+        }
+
+        .booking .book-form .flex{
+            display: flex;
+            flex-wrap: wrap;
+            gap:2rem;
+        }
+
+        .booking .book-form .flex .inputBox{
+            flex:1 1 41rem;
+        }
+
+        .booking .book-form .flex .inputBox input{
+            width: 100%;
+            padding:1.2rem 1.4rem;
+            font-size: 1.6rem;
+            color:#333;
+            text-transform: none;
+            margin-top: 1.5rem;
+            border:1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .booking .book-form .flex .inputBox input:focus{
+            background: #222;
+            color:white;
+        }
+
+        .booking .book-form .flex .inputBox input:focus::placeholder{
+            color:#ddd;
+        }
+
+        .booking .book-form .flex .inputBox span{
+            font-size: 1.5rem;
+            color:#333;
+        }
+
+        .booking .book-form .btn{
+            margin-top: 2rem;
+            padding: 1rem 2rem;
+            font-size: 1.6rem;
+            background: #ff6600;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+
+        .booking .book-form .btn:hover {
+            background: #cc5500;
+        }
+    </style>
+</head>
+<body>
+    <section class="booking">
+        <h1 class="heading-title">Book Your Trip!</h1>
+        
+        <div class="success-message" id="success-message"></div>
+        
+        <form action="book_form.php" method="post" class="book-form">
+            <div class="flex">
+                <div class="inputBox">
+                    <span>Name :</span>
+                    <input type="text" placeholder="Enter your name" name="name" required>
+                </div>
+                <div class="inputBox">
+                    <span>Email :</span>
+                    <input type="email" placeholder="Enter your email" name="email" required>
+                </div>
+                <div class="inputBox">
+                    <span>Phone :</span>
+                    <input type="number" placeholder="Enter your number" name="phone" required>
+                </div>
+                <div class="inputBox">
+                    <span>Address :</span>
+                    <input type="text" placeholder="Enter your address" name="address" required>
+                </div>
+  <td>
+                    <select id="destinationTo" name="destinationTo">
+                        <option value="jammu and kashmir">Jammu and Kashmir</option>
+                        <option value="himachal pradesh">Himachal Pradesh</option>
+                        <option value="punjab">Punjab</option>
+                        <option value="rajasthan">Rajasthan</option>
+                        <option value="uttar pradesh">Uttar Pradesh</option>
+                        <option value="west bengal">West Bengal</option>
+                        <option value="gujarat">Gujarat</option>
+                        <option value="uttarakhand">Uttarakhand</option>
+                        <option value="meghalaya">Meghalaya</option>
+                        <option value="maharastra">Maharastra</option>
+                        <option value="goa">Goa</option>
+                        <option value="telangana">Telangana</option>
+                        <option value="tamil nadu">Tamil Nadu</option>
+                        <option value="kerala">Kerala</option>
+                        <option value="karnataka">Karnataka</option>
+
+                    </select>
+                </td>
+
+                <div class="inputBox">
+                    <span>How many :</span>
+                    <input type="number" placeholder="Number of guests" name="guests" required>
+                </div>
+                <div class="inputBox">
+                    <span>Arrivals :</span>
+                    <input type="date" name="arrivals" required>
+                </div>
+                <div class="inputBox">
+                    <span>Leaving :</span>
+                    <input type="date" name="leaving" required>
+                </div>
+            </div>
+            <button type="submit" class="btn" name="send">Submit</button>
+        </form>
+    </section>
+</body>
+</html>
+

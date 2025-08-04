@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qr Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f4f4f4;
+        }
+        .form-container {
+            border: 1px solid #ccc;
+            padding: 20px;
+            border-radius: 5px;
+            width: 300px;
+            text-align: center;
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 20px;
+        }
+        .price {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: Black;
+            margin-bottom: 20px;
+        }
+        .confirm-btn {
+            background-color: #28a745;
+            color: white;
+            padding: 12px 20px;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+            display: block;
+            width: 100%;
+            margin-top: 10px;
+        }
+        .confirm-btn:hover {
+            background-color: #38c1f7f9;
+        }
+        .upload-section {
+            display: none;
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        .upload-section input {
+            width: 80%;
+            padding: 10px;
+            margin-top: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <img src="qr.jpeg" alt="QR Code"> <!-- Updated image source -->
+        <div class="price" id="priceDisplay"></div>
+        <h2>SCAN AND PAY</h2>
+        
+        <!-- Payment Done Button -->
+        <button onclick="window.location.href='successful.html'" class="confirm-btn">CONFIRM PAYMENT</button>
+        
+        <!-- Upload Section -->
+        <div id="uploadSection" class="upload-section">
+            <label for="transactionID"></label>
+            <input type="text" id="transactionID" name="transactionID" required placeholder="Enter the transaction ID">
+            <button onclick="showafterPaymentAlert()" class="confirm-btn">SUBMIT</button>
+        </div>
+    </div>
+    
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const totalPrice = urlParams.get('totalPrice');
+        document.getElementById('priceDisplay').textContent = totalPrice ? Total Price: ${totalPrice}/- : 'Price not available';
+        
+        function showPaymentAlert() {
+            alert("For the confirmation of your payment, please enter the transaction ID below.");
+            document.getElementById("uploadSection").style.display = "block";
+        }
+        function showafterPaymentAlert() {
+            alert("Your payment has been successful, the confirmation details will be sent to your mail directly.");
+            document.getElementById("uploadSection").style.display = "block";
+        }
+    </script>
+</body>
+</html>

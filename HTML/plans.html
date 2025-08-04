@@ -1,0 +1,131 @@
+<html>
+<head>
+    <title>Travel Packages</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background: url("https://www.clubmahindra.com/blog/media/section_images/blog-topic-6530ecb63a76c89.jpg") no-repeat center center fixed;
+            background-size: cover;
+            color: black;
+      
+        h1 {
+            text-align: center;
+            color: #fFF;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+        }
+        table {
+            width: 80%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            background-color: rgba(255, 255, 255, 0.9); /* Semi-transparent background for the table */
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+        th, td {
+            border: 1px solid #ddd;
+            text-align: center;
+            padding: 10px;
+        }
+        th {
+            background-color: rgba(0, 123, 255, 0.8); /* Slightly transparent header */
+            color: white;
+            font-weight: bold;
+        }
+        tr:nth-child(even) {
+            background-color: rgba(249, 249, 249, 0.9);
+        }
+        tr:hover {
+            background-color: rgba(241, 241, 241, 0.9);
+        }
+        select {
+            padding: 5px;
+            font-size: 14px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .button-container {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .next-button {
+            background-color: #28a745; /* Green color */
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+        .next-button:hover {
+            background-color: #218838; /* Darker green on hover */
+        }
+    </style>
+</head>
+<body>
+    <h1>Travel Details</h1>
+    
+    <!-- Table -->
+    <table>
+        <thead>
+            <tr>
+                <th>Destination From</th>
+                <th>Destination To</th>
+                <th>Departure Date</th>
+                <th>Number of Guests</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>
+                    <select id="destinationFrom" name="destinationFrom">
+                        <option value="jammu and kashmir">Jammu and Kashmir</option>
+                        <option value="himachal pradesh">Himachal Pradesh</option>
+                        <option value="punjab">Punjab</option>
+                        <option value="rajasthan">Rajasthan</option>
+                        <option value="uttar pradesh">Uttar Pradesh</option>
+                        <option value="west bengal">West Bengal</option>
+                        <option value="gujarat">Gujarat</option>
+                        <option value="uttarakhand">Uttarakhand</option>
+                        <option value="meghalaya">Meghalaya</option>
+                        <option value="maharastra">Maharastra</option>
+                        <option value="goa">Goa</option>
+                        <option value="telangana">Telangana</option>
+                        <option value="tamil nadu">Tamil Nadu</option>
+                        <option value="kerala">Kerala</option>
+                        <option value="karnataka">Karnataka</option>
+                    </select>
+                </td>
+                <td>
+                    <select id="destinationTo" name="destinationTo">
+                        <option value="jammu and kashmir">Jammu and Kashmir</option>
+                        <option value="himachal pradesh">Himachal Pradesh</option>
+                        <option value="punjab">Punjab</option>
+                        <option value="rajasthan">Rajasthan</option>
+                        <option value="uttar pradesh">Uttar Pradesh</option>
+                        <option value="west bengal">West Bengal</option>
+                        <option value="gujarat">Gujarat</option>
+                        <option value="uttarakhand">Uttarakhand</option>
+                        <option value="meghalaya">Meghalaya</option>
+                        <option value="maharastra">Maharastra</option>
+                        <option value="goa">Goa</option>
+                        <option value="telangana">Telangana</option>
+                        <option value="tamil nadu">Tamil Nadu</option>
+                        <option value="kerala">Kerala</option>
+                        <option value="karnataka">Karnataka</option>
+
+                    </select>
+                </td>
+                <td><input type="date"></td>
+                <td><input type="number" min="1" placeholder="Guests"></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- Next Button -->
+    <div class="button-container">
+        <button class="next-button">Next</button>
+    </div>
+</body>
+</html>

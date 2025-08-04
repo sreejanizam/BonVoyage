@@ -1,0 +1,137 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bon Voyage - Login</title>
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        /* Body Styling */
+        body {
+            background: url('https://media.cnn.com/api/v1/images/stellar/prod/170117152835-beautiful-india-hawa-mahal-jaipur-132721224.jpg?q=w_1900,h_1069,x_0,y_0,c_fill') no-repeat center center fixed;
+            background-size: cover;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Login Container Styling */
+        .login-container {
+            background: rgba(255, 255, 255, 0.85); /* Semi-transparent white background */
+            padding: 2rem 3rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            width: 90%;
+            max-width: 400px;
+        }
+
+        /* Heading Styling */
+        .login-container h1 {
+            font-size: 2rem;
+            color: #0078ff;
+            margin-bottom: 0.5rem;
+        }
+
+        .login-container h2 {
+            font-size: 1.2rem;
+            color: #555555;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Form Group Styling */
+        .form-group {
+            margin-bottom: 1rem;
+            text-align: left;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.9rem;
+            color: #333333;
+            margin-bottom: 0.3rem;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 0.8rem;
+            font-size: 0.9rem;
+            border: 1px solid #cccccc;
+            border-radius: 5px;
+        }
+
+        /* Button Styling */
+        .login-btn {
+            background: #0078ff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            padding: 0.8rem 1.5rem;
+            font-size: 1rem;
+            cursor: pointer;
+            margin-top: 1rem;
+            width: 100%;
+            transition: background 0.3s ease;
+        }
+
+        .login-btn:hover {
+            background: #005bb5;
+        }
+
+        /* Signup Link Styling */
+        .signup-link {
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            color: #555555;
+        }
+
+        .signup-link a {
+            color: #0078ff;
+            text-decoration: none;
+        }
+
+        .signup-link a:hover {
+            text-decoration: underline;
+        }
+
+        /* Error message styling */
+        .error-message {
+            color: red;
+            font-size: 0.9rem;
+            margin-top: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <h1>Bon Voyage</h1>
+        <h2>Login to Your Account</h2>
+
+    
+
+        <form method="post" action="login.php">
+            <div class="form-group">
+                <label for="username_or_email">Username or Email:</label>
+                <input type="text" id="username_or_email" name="username_or_email" placeholder="Enter your username or email" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" placeholder="Enter your password" required>
+            </div>
+            <button type="submit" class="login-btn">Login</button>
+            <p class="signup-link">Don't have an account? <a href="signup.html">Sign Up</a></p>
+        </form>
+    </div>
+</body>
+</html>
+
